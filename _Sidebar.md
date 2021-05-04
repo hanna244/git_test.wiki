@@ -5,7 +5,9 @@
 
 ## 소분류2
 <details>
-  <summary> -2020.04.20</summary>
+  <summary>회의록</summary>
+  - 2020.02.10
+  - 2020.02.20
 </details>
 
 
