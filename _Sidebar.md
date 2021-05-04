@@ -6,7 +6,7 @@
 ## 소분류2
 <details open>
 <summary>회의록</summary>
-- 2020.02.10. 
+- 2020.02.10  
 - 2020.02.20
 </details>
 
