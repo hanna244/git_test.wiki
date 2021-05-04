@@ -4,7 +4,7 @@
 [코딩 컨벤션](https://github.com/hanna244/git_test/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 소분류2
-<details open>
+<detail>
  <summary>회의록</summary>
   <ul>
    <li>2020.02.10</li>
