@@ -5,9 +5,11 @@
 
 ## 소분류2
 <details open>
-<summary>회의록</summary>
-- 2020.02.10  
-- 2020.02.20
+ <summary>회의록</summary>
+  <ul>
+   <li>2020.02.10</li>
+   <li>2020.02.20</li>
+  </ul>
 </details>
 
 # 대분류2
